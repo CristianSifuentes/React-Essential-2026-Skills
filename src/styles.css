@@ -1,0 +1,81 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #e8edf7;
+  background: #0b1020;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.layout {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: linear-gradient(145deg, #1a213a, #151b2f);
+  border: 1px solid #303b62;
+  border-radius: 16px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero h1 {
+  margin: 0.2rem 0 0.6rem;
+}
+
+.chip {
+  display: inline-block;
+  background: #243f7e;
+  border: 1px solid #4467ba;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.toc ol {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.toc a {
+  color: #a7d7ff;
+}
+
+.section ul,
+.skill-card ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.skeleton {
+  min-height: 200px;
+  background: linear-gradient(110deg, #1b2441 8%, #293a68 18%, #1b2441 33%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s linear infinite;
+}
+
+.error {
+  color: #ff9b9b;
+}
+
+@keyframes shimmer {
+  to {
+    background-position-x: -200%;
+  }
+}
